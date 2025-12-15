@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KILANGI - Premium Jewellery</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&family=Dancing+Script:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Announcement Bar -->
+    <div class="announcement-bar">
+        <p>Step into Sparkle - Pure Gold & Silver Await</p>
+        <div class="social-icons">
+            <a href="#" aria-label="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></a>
+            <a href="#" aria-label="Facebook"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="main-header">
+        <div class="header-container">
+            <div class="search-bar">
+                <input type="text" placeholder="Search for Earrings..">
+                <svg class="search-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.35-4.35"></path></svg>
+            </div>
+            <div class="logo">
+                <svg class="logo-icon" width="48" height="48" viewBox="0 0 48 48" fill="currentColor">
+                    <!-- Ornate Floral/Leafy Motif -->
+                    <!-- Center -->
+                    <circle cx="24" cy="20" r="3.5" fill="currentColor"/>
+                    <!-- Top petal -->
+                    <ellipse cx="24" cy="11" rx="3" ry="5" fill="currentColor"/>
+                    <!-- Side petals -->
+                    <ellipse cx="17" cy="16" rx="3" ry="5" fill="currentColor" transform="rotate(-40 17 16)"/>
+                    <ellipse cx="31" cy="16" rx="3" ry="5" fill="currentColor" transform="rotate(40 31 16)"/>
+                    <!-- Bottom leaves -->
+                    <path d="M18 24 Q16 27, 18 30 Q20 27, 18 24" fill="currentColor"/>
+                    <path d="M24 24 Q22 27, 24 32 Q26 27, 24 24" fill="currentColor"/>
+                    <path d="M30 24 Q28 27, 30 30 Q32 27, 30 24" fill="currentColor"/>
+                    <!-- Side decorative leaves -->
+                    <path d="M12 20 Q10 18, 8 20 Q10 22, 12 20" fill="currentColor"/>
+                    <path d="M36 20 Q38 18, 40 20 Q38 22, 36 20" fill="currentColor"/>
+                </svg>
+                <span class="logo-text">KILANGI</span>
+            </div>
+            <div class="header-icons">
+                <a href="#" aria-label="Wishlist"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg></a>
+                <a href="#" aria-label="Account"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg></a>
+                <a href="#" aria-label="Cart"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg></a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="main-nav">
+        <a href="#">All Jewellery</a>
+        <a href="#">Gold</a>
+        <a href="#">Silver</a>
+        <a href="#">Gifting</a>
+        <a href="#">About Us</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <!-- Hero Banner -->
+    <section class="hero-banner">
+        <div class="hero-left">
+            <div class="hero-content">
+                <h1>Because You Deserve to Feel Timeless.</h1>
+                <p>Each piece is thoughtfully designed to celebrate your individuality – blending modern elegance with lasting craftsmanship.</p>
+                <button class="cta-button">Explore the Elegance →</button>
+            </div>
+        </div>
+        <div class="hero-right">
+            <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=400&q=80" alt="Gold bracelet on wrist">
+        </div>
+    </section>
+
+    <!-- Features Section -->
+   
+
+    <!-- Bestsellers Section -->
+    <section class="bestsellers">
+        <section class="features">
+            <div class="feature-item">
+                <svg class="star-icon" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <span>Anti - Fade Polish</span>
+            </div>
+            <div class="feature-item">
+                <svg class="star-icon" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <span>Timeless Design</span>
+            </div>
+            <div class="feature-item">
+                <svg class="star-icon" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <span>Lightweight Comfort</span>
+            </div>
+            <div class="feature-item">
+                <svg class="star-icon" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <span>Modern Minimal</span>
+            </div>
+        </section>
+        <h2 class="section-title">Explore Our Timeless <em>Bestseller</em></h2>
+        <div class="category-filters">
+            <button class="filter-btn active" data-category="rings">Rings</button>
+            <button class="filter-btn" data-category="earrings">Earrings</button>
+            <button class="filter-btn" data-category="pendants">Pendants</button>
+            <button class="filter-btn" data-category="bracelets">Bracelets</button>
+            <button class="filter-btn" data-category="bangles">Bangles</button>
+        </div>
+        <div class="products-grid">
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1603561591411-07134e71a2a9?w=400&q=80" alt="Gold diamond ring">
+                <h3 class="product-name">TWISTED PETAL GOLD BRACELET</h3>
+                <div class="product-price">
+                    <span class="current-price">₹79904</span>
+                    <span class="original-price">₹99904</span>
+                </div>
+                <div class="color-options">
+                    <span class="color-swatch active" style="background-color: #d4af37;"></span>
+                    <span class="color-swatch" style="background-color: #c0c0c0;"></span>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1603561591411-07134e71a2a9?w=400&q=80" alt="Gold diamond ring">
+                <h3 class="product-name">TWISTED PETAL GOLD BRACELET</h3>
+                <div class="product-price">
+                    <span class="current-price">₹79904</span>
+                    <span class="original-price">₹99904</span>
+                </div>
+                <div class="color-options">
+                    <span class="color-swatch active" style="background-color: #d4af37;"></span>
+                    <span class="color-swatch" style="background-color: #c0c0c0;"></span>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1603561591411-07134e71a2a9?w=400&q=80" alt="Gold diamond ring">
+                <h3 class="product-name">TWISTED PETAL GOLD BRACELET</h3>
+                <div class="product-price">
+                    <span class="current-price">₹79904</span>
+                    <span class="original-price">₹99904</span>
+                </div>
+                <div class="color-options">
+                    <span class="color-swatch active" style="background-color: #d4af37;"></span>
+                    <span class="color-swatch" style="background-color: #c0c0c0;"></span>
+                </div>
+            </div>
+        </div>
+        <button class="shop-btn">Shop Bestsellers →</button>
+    </section>
+
+    <!-- Recently Viewed -->
+    <section class="recently-viewed">
+        <h2 class="section-title">Recently Viewed</h2>
+        <div class="products-grid">
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=400&q=80" alt="Gold engagement ring">
+                <h3 class="product-name">TWISTED PETAL GOLD BRACELET</h3>
+                <div class="product-price">
+                    <span class="current-price">₹79904</span>
+                    <span class="original-price">₹99904</span>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=400&q=80" alt="Gold engagement ring">
+                <h3 class="product-name">TWISTED PETAL GOLD BRACELET</h3>
+                <div class="product-price">
+                    <span class="current-price">₹79904</span>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=400&q=80" alt="Gold engagement ring">
+                <h3 class="product-name">TWISTED PETAL GOLD BRACELET</h3>
+                <div class="product-price">
+                    <span class="current-price">₹79904</span>
+                    <span class="original-price">₹99904</span>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=400&q=80" alt="Gold engagement ring">
+                <h3 class="product-name">TWISTED PETAL GOLD BRACELET</h3>
+                <div class="product-price">
+                    <span class="current-price">₹79904</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Personalized Gifts -->
+    <section class="personalized-gifts">
+        <h2 class="section-title">Make It Extra Special with Personalised<br>Gift Notes</h2>
+        <div class="gifts-layout">
+            <div class="gifts-main-image">
+                <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=400&q=80" alt="Person wearing gold necklaces and rings">
+            </div>
+            <div class="gifts-grid">
+                <div class="gift-item">
+                    <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=400&q=80" alt="Hands with rings">
+                    <button class="gift-btn">Shop Under ₹10000</button>
+                </div>
+                <div class="gift-item">
+                    <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=400&q=80" alt="Hands with rings">
+                    <button class="gift-btn">Shop Under ₹20000</button>
+                </div>
+                <div class="gift-item">
+                    <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=400&q=80" alt="Hands with rings">
+                    <button class="gift-btn">Shop Under ₹30000</button>
+                </div>
+                <div class="gift-item">
+                    <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=400&q=80" alt="Hands with rings">
+                    <button class="gift-btn">E-Gift Cards</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promotional Banners -->
+    <section class="promo-banners">
+        <div class="promo-banner promo-left">
+            <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=800&q=80" alt="Woman wearing gold necklaces">
+            <div class="promo-content">
+                <h3>Winter Love Has Arrived..</h3>
+                <button class="promo-btn dark">Explore New Arriavls →</button>
+            </div>
+        </div>
+        <div class="promo-banner promo-right">
+            <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=800&q=80" alt="Lab grown jewelry">
+            <div class="promo-content">
+                <h3>Introducing Lab Grown Silver and Gold</h3>
+                <button class="promo-btn light">Shop Gold and Silver →</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Collection Section -->
+    <section class="collection">
+        <h2 class="section-title">Explore Our Collection</h2>
+        <div class="collection-grid">
+            <div class="collection-item">
+                <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=400&q=80" alt="Rings">
+                <a href="#">Rings</a>
+            </div>
+            <div class="collection-item">
+                <img src="https://images.unsplash.com/photo-1603561591411-07134e71a2a9?w=400&q=80" alt="Earrings">
+                <a href="#">Earrings</a>
+            </div>
+            <div class="collection-item">
+                <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=800&q=80" alt="Pendants">
+                <a href="#">Pendants</a>
+            </div>
+            <div class="collection-item">
+                <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=400&q=80" alt="Bracelets">
+                <a href="#">Bracelets</a>
+            </div>
+            <div class="collection-item">
+                <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=800&q=80" alt="Necklace">
+                <a href="#">Necklace</a>
+            </div>
+            <div class="collection-item">
+                <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=400&q=80" alt="Bangles">
+                <a href="#">Bangles</a>
+            </div>
+            <div class="collection-item">
+                <img src="https://images.unsplash.com/photo-1603561591411-07134e71a2a9?w=400&q=80" alt="Accessories">
+                <a href="#">Accessories</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gifts Section -->
+    <section class="gifts-occasion">
+        <h2 class="section-title">Gifts That <em>Celebrate</em> Every Moment</h2>
+        <p class="section-description">Varius velit platea quis pellentesque mi et imperdiet. dolor sit amet consectetur.</p>
+        <div class="occasion-grid">
+            <div class="occasion-card">
+                <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=500&q=80" alt="Birthday gift">
+                <h3>BIRTHDAY</h3>
+                <p>Celebrate their special day with a timeless piece that shines as bright as they do.</p>
+                <button class="occasion-btn">Shop Birthday Gifts →</button>
+            </div>
+            <div class="occasion-card">
+                <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=500&q=80" alt="Anniversary gift">
+                <h3>ANNIVERSARY</h3>
+                <p>Mark your love story with jewellery that symbolizes everlasting connection and devotion.</p>
+                <button class="occasion-btn">Shop Anniversary Gifts →</button>
+            </div>
+            <div class="occasion-card">
+                <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=500&q=80" alt="Engagement gift">
+                <h3>ENGAGEMENT</h3>
+                <p>Begin forever with a piece that captures the promise of your beautiful journey ahead.</p>
+                <button class="occasion-btn">Shop Engagement Gifts →</button>
+            </div>
+        </div>
+        <button class="explore-more-btn">Explore More Collection →</button>
+    </section>
+
+    <!-- Ethos Section -->
+    <section class="ethos">
+        <div class="ethos-top">
+            <div class="ethos-image">
+                <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=500&q=80" alt="Person wearing jewelry">
+            </div>
+            <div class="ethos-content">
+                <span class="ethos-label">OUR ETHOS</span>
+                <h2>Every <em>Shape.</em> Every <em>Sparkle.</em></h2>
+                <p>Every piece we create is a blend of artistry and awareness handcrafted with precision, guided by purpose.</p>
+                <p>From ethically sourced materials to sustainable processes, we believe true beauty shines brightest when it's made responsibly.</p>
+                <button class="know-more-btn">Know More →</button>
+            </div>
+        </div>
+        <div class="ethos-bottom">
+            <div class="ethos-image">
+                <img src="https://images.unsplash.com/photo-1603561591411-07134e71a2a9?w=600&q=80" alt="Lab grown diamonds">
+            </div>
+            <div class="ethos-content">
+                <h2>Not Just A Trend. It's <em>The Future.</em></h2>
+                <p>Our lab-grown gold and silver jewellery is crafted with the same brilliance and purity as mined metals without the compromise.</p>
+                <div class="features-grid">
+                    <div class="feature-box">
+                        <div class="feature-icon">925</div>
+                        <p>925 Sterling Silver</p>
+                    </div>
+                    <div class="feature-box">
+                        <div class="feature-icon">✓</div>
+                        <p>Certified Diamonds</p>
+                    </div>
+                    <div class="feature-box">
+                        <div class="feature-icon">🌍</div>
+                        <p>Ethical Sourcing</p>
+                    </div>
+                    <div class="feature-box">
+                        <div class="feature-icon">↻</div>
+                        <p>Free 15 Days Return & Exchange</p>
+                    </div>
+                    <div class="feature-box">
+                        <div class="feature-icon">💍</div>
+                        <p>Customisable Designs</p>
+                    </div>
+                    <div class="feature-box">
+                        <div class="feature-icon">BIS</div>
+                        <p>BIS Hallmark</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <h2 class="testimonials-title">Voices of Our Happy Customer</h2>
+        <p class="testimonials-subtitle">Every piece we create carries a story but nothing shines brighter than the words of those who wear them.</p>
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=300&q=80" alt="Customer wearing ring">
+                <div class="stars">★★★★★</div>
+                <h4>"So pretty!"</h4>
+                <p>I recently ordered the 'Golden Radiance Hoops' from Kilangi, and I'm absolutely in love! The craftsmanship is stunning, and the shine is just perfect.</p>
+                <span class="customer-name">~ Harshad Mehta</span>
+            </div>
+            <div class="testimonial-card">
+                <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=300&q=80" alt="Customer wearing ring">
+                <div class="stars">★★★★★</div>
+                <h4>"So pretty!"</h4>
+                <p>I recently ordered the 'Golden Radiance Hoops' from Kilangi, and I'm absolutely in love! The craftsmanship is stunning, and the shine is just perfect.</p>
+                <span class="customer-name">~ Harshad Mehta</span>
+            </div>
+            <div class="testimonial-card">
+                <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=300&q=80" alt="Customer wearing necklace">
+                <div class="stars">★★★★★</div>
+                <h4>"So pretty!"</h4>
+                <p>I recently ordered the 'Golden Radiance Hoops' from Kilangi, and I'm absolutely in love! The craftsmanship is stunning, and the shine is just perfect.</p>
+                <span class="customer-name">~ Harshad Mehta</span>
+            </div>
+            <div class="testimonial-card">
+                <img src="https://images.unsplash.com/photo-1603561591411-07134e71a2a9?w=300&q=80" alt="Customer wearing earring">
+                <div class="stars">★★★★★</div>
+                <h4>"So pretty!"</h4>
+                <p>I recently ordered the 'Golden Radiance Hoops' from Kilangi, and I'm absolutely in love! The craftsmanship is stunning, and the shine is just perfect.</p>
+                <span class="customer-name">~ Harshad Mehta</span>
+            </div>
+        </div>
+        <button class="read-more-btn">Read More Review →</button>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-column">
+                <div class="footer-logo">
+                    <svg class="logo-icon" width="40" height="40" viewBox="0 0 40 40" fill="currentColor">
+                        <path d="M20 5 L15 10 L20 15 L25 10 Z M20 15 L15 20 L20 25 L25 20 Z M20 25 L15 30 L20 35 L25 30 Z"/>
+                    </svg>
+                    <span class="logo-text">KILANGI</span>
+                </div>
+                <p>Kilangi Jewellery is a premium brand specializing in exquisite silver and gold jewellery.</p>
+                <p>Known for its timeless elegance and fine craftsmanship, Kilangi offers a curated collection of traditional and contemporary designs perfect for every occasion.</p>
+            </div>
+            <div class="footer-column">
+                <h4>OUR COLLECTION</h4>
+                <ul>
+                    <li><a href="#">Rings</a></li>
+                    <li><a href="#">Earrings</a></li>
+                    <li><a href="#">Pendants</a></li>
+                    <li><a href="#">Bracelets</a></li>
+                    <li><a href="#">Necklaces</a></li>
+                    <li><a href="#">Bangles</a></li>
+                    <li><a href="#">Accessories</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>QUICK LINKS</h4>
+                <ul>
+                    <li><a href="#">All Jewellery</a></li>
+                    <li><a href="#">Gold</a></li>
+                    <li><a href="#">Silver</a></li>
+                    <li><a href="#">Gifting</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>POLICIES</h4>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Refund Policy</a></li>
+                    <li><a href="#">Shipping Policy</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms & Condition</a></li>
+                    <li><a href="#">FAQ's Policy</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-copyright">
+            <p>© 2025 / Kilangi</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
